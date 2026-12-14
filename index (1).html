@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="VYORA Technologies helps businesses grow with modern websites, AI-powered solutions and digital experiences.">
+  <title>VYORA Technologies | Build What's Next</title>
+  <style>
+    :root{--bg:#080b18;--panel:#10162a;--panel2:#0c1224;--text:#f4f6ff;--muted:#a7afc7;--line:rgba(160,177,220,.16);--purple:#8b5cf6;--blue:#38bdf8;--glow:rgba(139,92,246,.22)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(81,62,170,.22),transparent 36%),radial-gradient(ellipse at 0% 42%,rgba(27,117,172,.12),transparent 34%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,11,24,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:1.35rem;font-weight:900;letter-spacing:.16em}.brand span{color:#9b7bff}.navlinks{display:flex;gap:28px;color:#c3c9dc;font-size:.92rem}.navlinks a:hover{color:white}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 12px;font-size:1.2rem}
+    .hero{padding:100px 0 90px;display:grid;grid-template-columns:1.12fr .88fr;gap:50px;align-items:center;min-height:590px}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(139,92,246,.38);background:rgba(139,92,246,.1);color:#c9baff;border-radius:99px;padding:7px 13px;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}.dot{width:7px;height:7px;background:#67e8f9;border-radius:50%;box-shadow:0 0 14px #67e8f9}
+    h1{font-size:clamp(2.8rem,6vw,5.25rem);line-height:1.04;letter-spacing:-.055em;margin:24px 0}.gradient{background:linear-gradient(100deg,#fff 8%,#b6a2ff 48%,#5dd6ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{color:var(--muted);font-size:1.12rem;max-width:590px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;padding:13px 20px;border-radius:12px;font-weight:750;border:1px solid var(--line);transition:.2s}.btn.primary{background:linear-gradient(110deg,#7652e8,#397fdc);border:0;box-shadow:0 12px 34px var(--glow)}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.btn.secondary{background:rgba(255,255,255,.035)}
+    .visual{position:relative;min-height:390px;display:grid;place-items:center}.orb{width:min(340px,78vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 28%,#a78bfa 0,#6550c7 20%,#172b61 48%,#0b1127 70%);box-shadow:0 0 90px rgba(102,82,220,.28),inset -18px -25px 50px rgba(0,0,0,.5);position:relative}.orb:before,.orb:after{content:"";position:absolute;inset:-25px;border:1px solid rgba(137,167,255,.28);border-radius:50%;transform:rotate(-25deg) scaleY(.34)}.orb:after{transform:rotate(55deg) scaleY(.34);border-color:rgba(90,218,255,.35)}.orbtext{position:absolute;text-align:center;letter-spacing:.24em;font-weight:900;font-size:1.7rem;text-shadow:0 3px 24px #080b18}.orbtext small{display:block;font-size:.58rem;letter-spacing:.36em;color:#c6d5ff;margin-top:5px}
+    section{padding:82px 0}.section-head{max-width:680px;margin-bottom:38px}.kicker{color:#a994ff;text-transform:uppercase;letter-spacing:.18em;font-size:.76rem;font-weight:800}.section-head h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.12;letter-spacing:-.035em;margin:12px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(19,27,50,.92),rgba(11,16,32,.92));border:1px solid var(--line);border-radius:18px;padding:25px;min-height:220px;transition:.22s}.card:hover{transform:translateY(-5px);border-color:rgba(145,121,255,.55);box-shadow:0 18px 40px rgba(0,0,0,.22)}.ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(139,92,246,.25),rgba(56,189,248,.14));font-size:1.35rem}.card h3{margin:18px 0 8px;font-size:1.15rem}.card p{color:var(--muted);font-size:.94rem;margin:0}.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.aboutbox{border:1px solid var(--line);border-radius:22px;padding:30px;background:linear-gradient(145deg,rgba(41,46,91,.32),rgba(11,16,32,.85))}.statrow{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}.stat{padding:18px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid var(--line)}.stat strong{font-size:1.35rem;display:block}.stat span{font-size:.82rem;color:var(--muted)}.portfolio .card{min-height:190px}.tag{display:inline-block;color:#c7b9ff;background:rgba(139,92,246,.13);border:1px solid rgba(139,92,246,.24);padding:4px 9px;border-radius:99px;font-size:.72rem}
+    .cta{border:1px solid rgba(139,92,246,.32);border-radius:24px;padding:44px;background:radial-gradient(ellipse at 90% 0%,rgba(94,74,191,.26),transparent 50%),linear-gradient(120deg,#121a35,#0d1328)}.cta h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:10px 0}.cta p{color:var(--muted);max-width:620px}.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}.contactitem{border:1px solid var(--line);border-radius:14px;padding:17px;background:rgba(255,255,255,.025)}.contactitem small{display:block;color:var(--muted);margin-bottom:4px}.contactitem strong{overflow-wrap:anywhere}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.86rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.wa{position:fixed;right:20px;bottom:20px;z-index:9;background:#1caa68;color:white;border-radius:99px;padding:12px 17px;font-weight:800;box-shadow:0 8px 28px rgba(0,0,0,.35)}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:72px 0 55px;gap:12px}.visual{min-height:300px}.orb{width:245px}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#0b1021;padding:20px;flex-direction:column;gap:16px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}}
+    @media(max-width:540px){.wrap{width:min(100% - 30px,1120px)}.grid{grid-template-columns:1fr}.hero{min-height:auto}.visual{min-height:270px}.orb{width:220px}.cta{padding:28px 22px}.contactgrid{grid-template-columns:1fr}section{padding:65px 0}.lead{font-size:1rem}.wa{right:13px;bottom:13px}}
+  </style>
+
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="author" content="VYORA Technologies">
+  <meta name="keywords" content="VYORA Technologies, website development Agra, digital solutions Agra, AI automation, business website design, Uttar Pradesh">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VYORA Technologies | Build What's Next">
+  <meta property="og:description" content="Modern websites, practical AI solutions and digital experiences for growing businesses. Based in Agra, Uttar Pradesh.">
+  <meta property="og:site_name" content="VYORA Technologies">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "VYORA Technologies",
+    "description": "Digital solutions brand offering website development, practical AI-assisted workflows and digital presence services.",
+    "email": "abhishekideal50@gmail.com",
+    "telephone": "+91-7017908903",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Agra",
+      "addressRegion": "Uttar Pradesh",
+      "addressCountry": "IN"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Abhishek Pathak"
+    }
+  }
+  </script>
+
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">VY<span>O</span>RA</a><nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#contact">Contact</a></nav><button class="menu" id="menu" aria-label="Toggle menu">☰</button></div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div><div class="eyebrow"><span class="dot"></span> Technology • Creativity • Growth</div><h1>Build what's <span class="gradient">next.</span></h1><p class="lead">We help ambitious businesses move forward with modern websites, smart digital solutions and technology that makes work simpler.</p><div class="actions"><a class="btn primary" href="#contact">Start a project <span>↗</span></a><a class="btn secondary" href="#services">Explore services</a></div></div>
+    <div class="visual" aria-label="VYORA abstract technology emblem"><div class="orb"></div><div class="orbtext">VYORA<small>TECHNOLOGIES</small></div></div>
+  </div>
+  <section id="about"><div class="wrap about"><div><div class="section-head"><div class="kicker">Who we are</div><h2>Ideas into impact.<br><span class="gradient">Technology with purpose.</span></h2><p>VYORA Technologies is a growing digital solutions brand based in Agra, Uttar Pradesh. Our focus is practical: understand a business, find the right digital opportunity and build a solution that helps it grow.</p></div><a class="btn secondary" href="#contact">Talk to our team ↗</a></div><div class="aboutbox"><div class="kicker">Our approach</div><h3>Simple solutions. Thoughtful execution.</h3><p style="color:var(--muted)">We believe good technology should be useful, accessible and designed around real people. We work with clarity, creativity and a commitment to continuous improvement.</p><div class="statrow"><div class="stat"><strong>01</strong><span>Understand the need</span></div><div class="stat"><strong>02</strong><span>Plan the solution</span></div><div class="stat"><strong>03</strong><span>Build with care</span></div><div class="stat"><strong>04</strong><span>Improve and grow</span></div></div></div></div></section>
+  <section id="services" style="background:rgba(255,255,255,.018);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap"><div class="section-head"><div class="kicker">What we do</div><h2>Digital services for <span class="gradient">real-world growth.</span></h2><p>Flexible support for local businesses, startups and teams ready to strengthen their digital presence.</p></div><div class="grid">
+    <article class="card"><div class="ico">⌘</div><h3>Website Development</h3><p>Responsive, modern websites that introduce your business clearly and help customers take the next step.</p></article>
+    <article class="card"><div class="ico">✧</div><h3>AI & Automation</h3><p>Explore practical AI-assisted workflows that reduce repetitive work and support better productivity.</p></article>
+    <article class="card"><div class="ico">◈</div><h3>Digital Presence</h3><p>Build a consistent online identity with clear messaging, useful content and customer-friendly experiences.</p></article>
+    <article class="card"><div class="ico">▦</div><h3>Business Solutions</h3><p>Digital catalogues, enquiry flows and simple tools that make everyday business operations easier.</p></article>
+    <article class="card"><div class="ico">◎</div><h3>Technology Consulting</h3><p>Get clear guidance on choosing suitable digital tools and planning your next technology step.</p></article>
+    <article class="card"><div class="ico">↗</div><h3>Ongoing Support</h3><p>Keep your digital assets updated with practical improvements as your business evolves.</p></article>
+  </div></div></section>
+  <section class="portfolio" id="work"><div class="wrap"><div class="section-head"><div class="kicker">Selected concepts</div><h2>What we can <span class="gradient">create.</span></h2><p>Concept examples that demonstrate the kind of digital experiences VYORA can develop.</p></div><div class="grid">
+    <article class="card"><span class="tag">Website concept</span><h3>Local Business Website</h3><p>A clean digital storefront for a neighbourhood business, with services, location and enquiry details.</p></article>
+    <article class="card"><span class="tag">Digital catalogue</span><h3>Product Showcase</h3><p>A mobile-friendly catalogue that helps customers browse offerings and contact the business.</p></article>
+    <article class="card"><span class="tag">AI workflow concept</span><h3>Smart Enquiry Assistant</h3><p>A concept for organizing common customer questions and helping teams respond consistently.</p></article>
+  </div><p style="color:var(--muted);font-size:.82rem;margin-top:16px">Portfolio concepts are illustrative examples, not claims of completed client work.</p></div></section>
+  <section id="contact"><div class="wrap"><div class="cta"><div class="kicker">Let's work together</div><h2>Have an idea?<br><span class="gradient">Let's make it happen.</span></h2><p>Tell us what your business needs. We'll start with a conversation and explore a practical way forward.</p><div class="actions"><a class="btn primary" href="https://wa.me/917017908903?text=Hello%20VYORA%2C%20I%20want%20to%20discuss%20a%20project.">Chat on WhatsApp ↗</a><a class="btn secondary" href="mailto:abhishekideal50@gmail.com?subject=VYORA%20Project%20Enquiry">Send an email</a></div><div class="contactgrid"><div class="contactitem"><small>Founder</small><strong>Abhishek Pathak</strong></div><div class="contactitem"><small>Location</small><strong>Agra, Uttar Pradesh, India</strong></div><div class="contactitem"><small>WhatsApp / Phone</small><strong>+91 70179 08903</strong></div><div class="contactitem"><small>Email</small><strong>abhishekideal50@gmail.com</strong></div></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong style="color:#fff;letter-spacing:.14em">VYORA TECHNOLOGIES</strong><div>Build what's next.</div></div><div>© <span id="year"></span> VYORA Technologies. All rights reserved.</div></div></footer>
+<a class="wa" href="https://wa.me/917017908903" aria-label="Chat with VYORA on WhatsApp">WhatsApp ↗</a>
+<script>
+  const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+  menu.addEventListener('click',()=>links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
